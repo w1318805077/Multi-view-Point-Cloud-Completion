@@ -1,0 +1,36 @@
+# 大文件 / 模型
+samurai-master/
+dobot-SDK/
+*.pth
+*.onnx
+*.engine
+*.tar
+*.tar.gz
+*.rar
+
+# 拍摄数据 (太大)
+captured/
+output/
+
+# 嵌套仓库 (单独管理)
+eyeinhand/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# conda 环境
+.conda/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+Log/
+
+# 系统文件
+Thumbs.db
+.DS_Store
